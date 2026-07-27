@@ -1,0 +1,3 @@
+{
+  "extends": "@violet-odds/config/tsconfig.base.json"
+}
