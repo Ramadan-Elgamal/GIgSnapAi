@@ -8,11 +8,14 @@
     "start": "next start"
   },
   "dependencies": {
+    "@gsap/react": "^2.1.2",
     "@swc/helpers": "^0.5.23",
+    "@thesvg/react": "^3.2.14",
     "@violet-odds/env": "workspace:*",
     "@violet-odds/ui": "workspace:*",
     "babel-plugin-react-compiler": "^1.0.0",
     "dotenv": "catalog:",
+    "gsap": "^3.15.0",
     "lucide-react": "catalog:",
     "next": "^16.2.0",
     "next-themes": "catalog:",
