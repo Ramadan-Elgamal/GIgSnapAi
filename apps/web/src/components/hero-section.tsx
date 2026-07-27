@@ -23,7 +23,7 @@ export default function HeroSection() {
       stagger: 0.1,
       ease: "power3.out",
     });
-
+    
     // Demo Image Reveal
     gsap.from(".hero-demo", {
       y: 80,
@@ -45,12 +45,12 @@ export default function HeroSection() {
           </h1>
           <p className="hero-elem mt-6 max-w-2xl text-lg text-[var(--color-ink-2)] md:text-xl">
             Launch a thumbnail, get clicks, and grow your gig faster with AI. High-converting designs in 30 seconds.
-          </p>
+                </p>
           
           <div className="hero-elem mt-10 w-full max-w-2xl">
             <div className="relative flex w-full flex-col items-start justify-between rounded-[20px] bg-[var(--color-paper-2)] p-4 shadow-xl border border-[var(--color-rule)] text-left">
-              <input 
-                type="text" 
+                <input 
+                  type="text" 
                 placeholder="What gig are you building a thumbnail for?" 
                 className="w-full bg-transparent px-4 py-4 text-lg outline-none placeholder:text-[var(--color-ink-2)]"
               />
@@ -63,7 +63,7 @@ export default function HeroSection() {
                 </button>
               </div>
             </div>
-            
+
             <div className="mt-6 flex flex-col items-center justify-center gap-2 text-sm text-[var(--color-ink-2)] sm:flex-row sm:gap-4">
               <div className="flex items-center gap-1 text-[#00b67a]">
                 <Check className="h-4 w-4 stroke-[3]" />
@@ -77,20 +77,21 @@ export default function HeroSection() {
           </div>
         </div>
       </section>
-
+          
       {/* --- Product Demo Image --- */}
       <section className="w-full pb-24">
         <div className="hero-demo mx-auto w-11/12 max-w-5xl overflow-hidden rounded-[24px] border border-[var(--color-rule)] shadow-2xl">
-          <Image 
-            src="/hero-demo.png" 
+            <Image 
+              src="/hero-demo.png" 
             alt="GigSnap AI Demo Interface" 
             width={1024} 
             height={1024}
             className="w-full aspect-video object-cover"
-            priority
-          />
-        </div>
-      </section>
+              priority
+            />
+          </div>
+
+        </section>
       </div>
     </PatternBackground>
   );

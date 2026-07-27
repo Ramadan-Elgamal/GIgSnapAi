@@ -1,50 +1,50 @@
 import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-[var(--color-rule)] bg-[var(--color-paper-2)] py-12 md:py-16">
-      <div className="mx-auto w-11/12 max-w-6xl">
-        <div className="grid grid-cols-2 gap-8 md:grid-cols-4">
-          <div className="col-span-2 md:col-span-1">
-            <span className="font-display text-lg font-medium tracking-tight">GigSnap AI</span>
-            <p className="mt-4 text-sm text-[var(--color-ink-2)]">
-              AI-powered thumbnails for gig economy freelancers. Get clicked. Get hired.
-            </p>
+    <footer className="w-full bg-[var(--color-ink)] text-[var(--color-paper)] pt-32 pb-12 border-t border-[var(--color-rule)]">
+      <div className="mx-auto max-w-7xl px-4 md:px-8">
+        
+        {/* Statement Hero */}
+        <div className="flex flex-col items-center text-center mb-32">
+          <h2 className="font-display text-5xl md:text-7xl lg:text-[9rem] font-medium tracking-tight leading-[0.9] mb-8">
+            The end of<br/>bad thumbnails.
+          </h2>
+          <p className="text-xl md:text-3xl text-[var(--color-paper)]/60 max-w-2xl font-light">
+            Start converting clicks into paying gigs.
+          </p>
+        </div>
+
+        {/* Minimal Footer Links */}
+        <div className="flex flex-col md:flex-row items-center justify-between border-t border-[var(--color-paper)]/20 pt-10 gap-6 text-sm text-[var(--color-paper)]/50 font-medium">
+          
+          <div className="flex items-center gap-6">
+            <span className="font-display text-lg text-[var(--color-paper)] tracking-tight">GigSnap AI</span>
+            <span>© 2026 All Rights Reserved</span>
           </div>
           
-          <div>
-            <h4 className="mb-4 font-mono text-xs uppercase tracking-wider text-[var(--color-ink-2)]">Product</h4>
-            <ul className="flex flex-col gap-3 text-sm">
-              <li><Link href="#features" className="transition-colors hover:text-[var(--color-accent)]">Features</Link></li>
-              <li><Link href="#pricing" className="transition-colors hover:text-[var(--color-accent)]">Pricing</Link></li>
-              <li><Link href="#" className="transition-colors hover:text-[var(--color-accent)]">Showcase</Link></li>
-            </ul>
+          <div className="flex items-center gap-8">
+            <Link 
+              href="#" 
+              className="group flex items-center gap-1 hover:text-[var(--color-paper)] transition-colors focus-visible:outline-none focus-visible:text-[var(--color-paper)] focus-visible:underline"
+            >
+              Twitter <ArrowUpRight className="w-3 h-3 opacity-0 -translate-y-1 translate-x-1 group-hover:opacity-100 group-hover:translate-y-0 group-hover:translate-x-0 transition-all duration-300" />
+            </Link>
+            <Link 
+              href="#" 
+              className="hover:text-[var(--color-paper)] transition-colors focus-visible:outline-none focus-visible:text-[var(--color-paper)] focus-visible:underline"
+            >
+              Terms of Service
+            </Link>
+            <Link 
+              href="#" 
+              className="hover:text-[var(--color-paper)] transition-colors focus-visible:outline-none focus-visible:text-[var(--color-paper)] focus-visible:underline"
+            >
+              Privacy Policy
+            </Link>
           </div>
-
-          <div>
-            <h4 className="mb-4 font-mono text-xs uppercase tracking-wider text-[var(--color-ink-2)]">Company</h4>
-            <ul className="flex flex-col gap-3 text-sm">
-              <li><Link href="#" className="transition-colors hover:text-[var(--color-accent)]">About</Link></li>
-              <li><Link href="#" className="transition-colors hover:text-[var(--color-accent)]">Blog</Link></li>
-              <li><Link href="#" className="transition-colors hover:text-[var(--color-accent)]">Careers</Link></li>
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="mb-4 font-mono text-xs uppercase tracking-wider text-[var(--color-ink-2)]">Legal</h4>
-            <ul className="flex flex-col gap-3 text-sm">
-              <li><Link href="#" className="transition-colors hover:text-[var(--color-accent)]">Privacy Policy</Link></li>
-              <li><Link href="#" className="transition-colors hover:text-[var(--color-accent)]">Terms of Service</Link></li>
-            </ul>
-          </div>
-        </div>
         
-        <div className="mt-12 border-t border-[var(--color-rule)] pt-8 flex flex-col md:flex-row items-center justify-between text-xs text-[var(--color-ink-2)]">
-          <p>© {new Date().getFullYear()} GigSnap AI. All rights reserved.</p>
-          <div className="mt-4 flex gap-4 md:mt-0">
-            <Link href="#" className="hover:text-[var(--color-ink)]">Twitter</Link>
-            <Link href="#" className="hover:text-[var(--color-ink)]">LinkedIn</Link>
-          </div>
         </div>
       </div>
     </footer>

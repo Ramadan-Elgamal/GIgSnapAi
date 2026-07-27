@@ -24,3 +24,6 @@ These rules are specific to this portfolio project. All AI agents must strictly 
 - **Scripts**: When running tasks across the monorepo, use `turbo run <script>`. To target a specific app, use the `--filter` flag (e.g., `pnpm turbo run dev --filter=web`).
 - **Installing Packages**: To add a package to a specific workspace, use the `--filter` flag: `pnpm --filter <app-or-package-name> add <dependency>`.
 - **Workspace Navigation**: When running CLI tools (like shadcn), ensure you execute them from the correct directory (e.g., `packages/ui` if that is where the UI library resides, or from root with appropriate filters).
+
+## Component Implementation Constraints
+- **Avoid Missing Utility Imports**: Do NOT assume `import { cn } from "@/lib/utils"` exists in every package or app (e.g., it is often missing in `apps/web` aliases in this monorepo). When writing or refactoring React components, use standard template literals or array joins (`[].join(' ')`) for conditional classes to prevent "Module not found" build errors, unless you are working strictly within the `packages/ui` directory where it is explicitly defined.
